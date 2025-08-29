@@ -1,0 +1,14 @@
+# Rust
+/target/
+**/target/
+**/*.rs.bk
+
+
+# General
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+*.log
+.vscode/
